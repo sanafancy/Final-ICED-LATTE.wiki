@@ -78,6 +78,18 @@ Al final del sprint nos ha quedado el Kanban así:
 #### Sprint 2: 15/03/2025 – 25/03/2025
 ![image](https://github.com/user-attachments/assets/ccf0f84a-8255-4d6d-a1fb-1ed233a4a11e)
 ![image](https://github.com/user-attachments/assets/dd58504a-43dc-4a3e-9280-8ae2d627a608)
+- En este sprint nos hemos enfrentado al problema de que, al intentar marcar un restaurante como favorito, no aparece el icono que indica que el restaurante está en la lista de favoritos.
+- **Asistencia**: Completa.
+
+#### Sprint 3: 25/03/2025 – 04/04/2025
+![image](https://github.com/user-attachments/assets/2cf5f7c4-70a5-4290-9a20-09340026a39d)
+- En la rama marcar favorito hemos desarrollado una parte de función mientras que la otra teníamos el mismo conflicto del sprint anterior por eso la hemos dejado al final puesto que no va a afectar el flujo del más desarrollo.
+- Hemos fusionado las funcionalidades modificar carta con crear menú, y para el final de este sprint tendremos un 95% de ambas ramas.
+
+![image](https://github.com/user-attachments/assets/730dd3f1-0033-4d48-9239-b79fbbe98f7d)
+- La dirección que hemos implementado es la del restaurante.
+- En este mid sprint hemos discutido el desarrollo de las tareas asignadas al principio del sprint.
+
 
 ---
 
