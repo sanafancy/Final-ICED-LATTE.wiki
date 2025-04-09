@@ -90,6 +90,22 @@ Al final del sprint nos ha quedado el Kanban así:
 - La dirección que hemos implementado es la del restaurante.
 - En este mid sprint hemos discutido el desarrollo de las tareas asignadas al principio del sprint.
 
+![image](https://github.com/user-attachments/assets/43428d2e-b6b3-49bf-89c0-1a6e056a801f)
+
+
+Sprint 4: 04/04/2025- 14/04/2025
+![image](https://github.com/user-attachments/assets/2431fd91-01ec-4077-b6b9-81ce5beb54b9)
+
+- En la rama de CrearPago se crean los objetos necesarios, además se crea el servicio crearEntrega().
+- Se crea la rama AsignarRepartidor basado en las instrucciones indicadas, creando el servicio notificarRepartidor(), además del servicio notificarEntrega() del pedido.
+
+- Duración: 55 min 
+- Asistencia completa
+
+![image](https://github.com/user-attachments/assets/e1deef6a-6a1e-4342-899c-7811d5777aec)
+
+- Duración: 24 min
+- Asistencia completa
 
 ---
 
