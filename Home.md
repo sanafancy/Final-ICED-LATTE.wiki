@@ -93,7 +93,7 @@ Al final del sprint nos ha quedado el Kanban así:
 ![image](https://github.com/user-attachments/assets/43428d2e-b6b3-49bf-89c0-1a6e056a801f)
 
 
-Sprint 4: 04/04/2025- 14/04/2025
+#### Sprint 4: 04/04/2025- 14/04/2025
 ![image](https://github.com/user-attachments/assets/2431fd91-01ec-4077-b6b9-81ce5beb54b9)
 
 - En la rama de CrearPago se crean los objetos necesarios, además se crea el servicio crearEntrega().
