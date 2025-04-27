@@ -115,11 +115,11 @@ Al final del sprint se queda así el Kanban
 ### Sprint 5: 15/04/2025 – 26/04/2025
 ![image](https://github.com/user-attachments/assets/b28833c4-739b-4534-be1c-e8e4b76cbef2)
 
-En este midsprint no hemos logrado avanzar la parte del funcionamiento de las entidades planteadas al principio del sprint, por eso la reunión duró 23 min y fue para discutir lo que hay que avanzar para el final del sprint.
+- En este midsprint no hemos logrado avanzar la parte del funcionamiento de las entidades planteadas al principio del sprint, por eso la reunión duró 23 min y fue para discutir lo que hay que avanzar para el final del sprint.
 
 ![image](https://github.com/user-attachments/assets/fdcfa99d-28a4-46e9-a5b8-31175fc13d63)
 
-Fin del Sprint
+- Fin del Sprint
 ![image](https://github.com/user-attachments/assets/e9286440-a022-4574-bf99-72fbf0d8820f)
 
 
