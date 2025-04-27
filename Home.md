@@ -107,6 +107,25 @@ Al final del sprint nos ha quedado el Kanban así:
 - Duración: 24 min
 - Asistencia completa
 
+Al final del sprint se queda así el Kanban
+
+![image](https://github.com/user-attachments/assets/02b0886f-dc7e-43b8-a19c-7884ae166aa2)
+
+
+### Sprint 5: 15/04/2025 – 26/04/2025
+![image](https://github.com/user-attachments/assets/b28833c4-739b-4534-be1c-e8e4b76cbef2)
+
+En este midsprint no hemos logrado avanzar la parte del funcionamiento de las entidades planteadas al principio del sprint, por eso la reunión duró 23 min y fue para discutir lo que hay que avanzar para el final del sprint.
+
+![image](https://github.com/user-attachments/assets/fdcfa99d-28a4-46e9-a5b8-31175fc13d63)
+
+Fin del Sprint
+![image](https://github.com/user-attachments/assets/e9286440-a022-4574-bf99-72fbf0d8820f)
+
+
+### Sprint 6: 26/04/2025 – 06/05/2025
+![image](https://github.com/user-attachments/assets/ba3074a1-4c9a-46a8-830b-d1633bcfd48b)
+
 ---
 
 **Entidad Colaboradora:** UCLM - Universidad Castilla la Mancha
