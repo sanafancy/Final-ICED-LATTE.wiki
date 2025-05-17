@@ -130,6 +130,7 @@ Al final del sprint se queda así el Kanban
 
 ### Sprint 7: 06/05/2025 – 16/05/2025
 ![image](https://github.com/user-attachments/assets/3a188725-5a6f-469d-bb00-ad8ea40b6b96)
+![image](https://github.com/user-attachments/assets/3a9734f9-8c76-4f43-96f8-1fafd7c01548)
 
 ---
 
